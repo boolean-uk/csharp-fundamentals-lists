@@ -16,7 +16,7 @@ namespace csharp_fundamentals_lists.Test
         public void Question1()
         {
 
-            Assert.IsTrue(_core.Question1().Contains("Phish Food", StringComparer.OrdinalIgnoreCase) && _core.Question1().Contains("Peanut Butter Cup", StringComparer.OrdinalIgnoreCase));
+            Assert.IsTrue(_core.Question1().Contains("Banana", StringComparer.OrdinalIgnoreCase) && _core.Question1().Contains("Oreo", StringComparer.OrdinalIgnoreCase));
             
         }
         [Test]
